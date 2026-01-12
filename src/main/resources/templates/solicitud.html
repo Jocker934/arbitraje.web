@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Solicitud de servicio · Árbitros Rubén Lozano</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body class="page">
+
+<header class="navbar">
+    <div class="navbar-inner">
+        <div class="brand">
+            <div class="brand-logo-wrapper">
+                <img src="/img/logo.png" alt="Logo Árbitros Rubén Lozano" class="brand-logo">
+            </div>
+            <div>
+                <div class="brand-text-main">ÁRBITROS RUBÉN LOZANO</div>
+                <div class="brand-text-sub">Servicios de arbitraje deportivo</div>
+            </div>
+        </div>
+
+        <ul class="nav-links">
+            <a th:href="@{/#inicio}">Inicio</a>
+            <a th:href="@{/#nosotros}">Nosotros</a>
+            <a th:href="@{/#servicios}">Servicios</a>
+            <a th:href="@{/#arbitros}">Nuestro equipo</a>
+            <a th:href="@{/#clientes}">Clientes</a>
+            <a th:href="@{/solicitud}">Solicitud</a>
+
+        </ul>
+    </div>
+</header>
+
+<main class="main">
+
+    <section class="section section-request">
+        <header>
+            <span class="about-pill">Reserva de arbitraje</span>
+            <h1 class="section-title">Solicitud de servicio</h1>
+            <p class="section-subtitle">
+                Completa el formulario y nos pondremos en contacto para confirmar disponibilidad,
+                tarifas y detalles de tu campeonato o evento deportivo.
+            </p>
+        </header>
+
+        <div class="request-layout">
+            <!-- Formulario -->
+            <form th:action="@{/solicitud}" method="post" class="request-form">
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="telefono">Teléfono / WhatsApp</label>
+                        <input type="text" id="telefono" name="telefono" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="organizacion">Organización</label>
+                        <input type="text" id="organizacion" name="organizacion"
+                               placeholder="Liga, colegio, empresa, etc.">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="deporte">Deporte</label>
+                        <select id="deporte" name="deporte" required>
+                            <option value="">Seleccione una opción</option>
+                            <option value="Fútbol">Fútbol</option>
+                            <option value="Vóley">Vóley</option>
+                            <option value="Básquet">Básquet</option>
+                            <option value="Mixto / varios">Mixto / varios</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="tipoEvento">Tipo de evento</label>
+                        <input type="text" id="tipoEvento" name="tipoEvento"
+                               placeholder="Liga, relámpago, interno, amistoso, etc.">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="fecha">Fecha tentativa</label>
+                        <input type="date" id="fecha" name="fecha">
+                    </div>
+                    <div class="form-field">
+                        <label for="horario">Horarios aproximados</label>
+                        <input type="text" id="horario" name="horario"
+                               placeholder="Ej. sábados de 3 a 7 pm">
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="lugar">Lugar / distrito</label>
+                    <input type="text" id="lugar" name="lugar" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="detalle">Detalle adicional</label>
+                    <textarea id="detalle" name="detalle" rows="4"
+                              placeholder="Cantidad aproximada de partidos, categorías, reglas especiales, etc."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Enviar solicitud
+                </button>
+
+                <p class="form-note">
+                    Al enviar este formulario, recibirás una respuesta por correo o WhatsApp
+                    con la confirmación de disponibilidad.
+                </p>
+
+                <p th:if="${enviado}" class="form-success">
+                    ¡Solicitud enviada! Pronto nos pondremos en contacto contigo.
+                </p>
+            </form>
+
+            <!-- Lado derecho: info de contacto -->
+            <aside class="request-aside">
+                <h3>Contacto directo</h3>
+                <p>Si prefieres coordinar directamente:</p>
+                <ul>
+                    <li><strong>Teléfono / WhatsApp:</strong> +51 922 495 615</li>
+                    <li><strong>Correo:</strong> arbitrosrubenlozano24@gmail.com</li>
+                    <li><strong>Zona:</strong> Lima y Provincias</li>
+                </ul>
+                <p class="request-note">
+                    Recomendamos enviar el detalle por el formulario para tener toda la
+                    información del torneo en un solo lugar.
+                </p>
+            </aside>
+        </div>
+    </section>
+
+</main>
+
+<!-- Botón flotante de WhatsApp (también en esta página) -->
+<a href="https://wa.me/519999999999?text=Hola%20quiero%20informaci%C3%B3n%20sobre%20servicios%20de%20arbitraje"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener">
+    <img src="/img/whatsapp.svg" alt="WhatsApp">
+</a>
+
+<footer class="footer">
+    &copy; 2025 Árbitros Rubén Lozano · Todos los derechos reservados
+</footer>
+</body>
+</html>
+
+
+

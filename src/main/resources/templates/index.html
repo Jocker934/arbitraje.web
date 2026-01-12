@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Árbitros Rubén Lozano</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body class="page">
+
+<header class="navbar">
+    <div class="navbar-inner">
+        <div class="brand">
+            <!-- Cambia /img/logo.png por la ruta de tu logo -->
+            <div class="brand-logo-wrapper">
+                <img src="/img/logo.png" alt="Logo Árbitros Rubén Lozano" class="brand-logo">
+            </div>
+            <div>
+                <div class="brand-text-main">ÁRBITROS RUBÉN LOZANO</div>
+                <div class="brand-text-sub">Servicios de arbitraje deportivo</div>
+            </div>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#arbitros">Nuestro equipo</a></li>
+            <li><a href="#clientes">Clientes</a></li>
+            <li><a th:href="@{/solicitud}" class="nav-cta">Solicitud</a></li>
+        </ul>
+    </div>
+</header>
+
+<main class="main">
+
+    <section id="inicio" class="section hero">
+    <div>
+        <!-- (aquí dejas igual el título, subtítulo, botones, etc.) -->
+        <h1 class="hero-title">Arbitraje profesional para tus torneos y campeonatos</h1>
+        <p class="hero-subtitle">
+            Árbitros capacitados para fútbol, vóley y básquet, con enfoque en imparcialidad,
+            puntualidad y respeto por el juego limpio.
+        </p>
+
+        <div class="hero-badges">
+            <span class="badge badge-primary">Fútbol · Vóley · Básquet</span>
+            <span class="badge badge-yellow">Torneos empresariales y ligas</span>
+        </div>
+
+        <div class="hero-actions">
+            <a th:href="@{/solicitud}" class="btn btn-primary">Solicitar servicio</a>
+            <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
+        </div>
+    </div>
+
+    <!-- 🎥 "Tarjeta de video" -->
+        <!-- 🎥 Hero con video real -->
+    <aside class="hero-video">
+        <div class="hero-video-inner">
+            <!-- Video de fondo -->
+            <video class="hero-video-media" autoplay muted loop playsinline>
+                <source src="/video/highlight.mp4" type="video/mp4">
+                Tu navegador no soporta video HTML5.
+            </video>
+            <!-- Icono de play decorativo -->
+            <div class="hero-video-play">
+                ▶
+            </div>
+        </div>
+                  
+    </aside>
+
+</section>
+
+    <!-- NOSOTROS -->
+<section id="nosotros" class="section section-about">
+    <div class="about-card">
+
+        <header class="about-header">
+            <span class="about-pill">Sobre la empresa</span>
+            <h2 class="section-title">Nosotros</h2>
+            <p class="section-subtitle">
+                Árbitros Rubén Lozano ofrece servicios de arbitraje deportivo para torneos, ligas y eventos
+                especiales, con un enfoque en la imparcialidad, la organización y el respeto por el juego limpio.
+            </p>
+        </header>
+
+        <div class="about-layout">
+            <!-- IZQUIERDA: TEXTO GENERAL -->
+            <div class="about-text">
+                <h3 class="about-subtitle">Quiénes somos</h3>
+                <p>
+                    Somos un equipo de árbitros y coordinadores de campo que brinda soporte completo a
+                    campeonatos de fútbol, vóley y básquet. Trabajamos con ligas distritales, colegios,
+                    empresas y organizaciones que buscan un servicio serio y responsable.
+                </p>
+
+                <div class="about-columns">
+                    <div class="about-block about-highlight about-mission">
+                        <h4>Misión</h4>
+                        <p>
+                            Proveer servicios de arbitraje deportivo confiables, imparciales y puntuales,
+                            contribuyendo a que cada torneo se desarrolle de forma organizada, segura y respetuosa
+                            con los participantes.
+                        </p>
+                    </div>
+
+                    <div class="about-block about-highlight about-vision">
+                        <h4>Visión</h4>
+                        <p>
+                            Ser una de las referencias principales de arbitraje deportivo a nivel local y regional,
+                            reconocidos por la calidad humana y profesional de nuestro equipo en cada competencia.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="about-block">
+                    <h4>Valores</h4>
+                    <ul class="about-values">
+                        <li><span>Imparcialidad</span>Decisiones justas para todos los equipos.</li>
+                        <li><span>Puntualidad</span>Respeto por los horarios y la planificación del torneo.</li>
+                        <li><span>Respeto</span>Trato correcto hacia jugadores, cuerpo técnico y organización.</li>
+                        <li><span>Compromiso</span>Presencia y concentración durante todo el encuentro.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- DERECHA: FUNDADOR -->
+            <aside class="about-founder">
+                    <div class="about-founder-card">
+                        <div class="about-founder-header">
+                            <img src="/img/ruben-lozano.jpg"
+                                alt="Foto de Rubén Lozano"
+                                class="about-founder-photo">
+
+                            <div>
+                                <h3 class="card-title">Rubén Lozano</h3>
+                                <p class="about-founder-role">Fundador · Árbitro principal</p>
+                            </div>
+                        </div>
+
+                        <p>
+                            Rubén cuenta con experiencia arbitrando campeonatos distritales, eventos empresariales
+                            y torneos recreativos, liderando un equipo de árbitros que comparte su compromiso con
+                            el orden y el juego limpio.
+                        </p>
+
+                        <div class="about-founder-quote">
+                            <p>
+                                “Mi objetivo es que cada partido se juegue con respeto, claridad en las decisiones
+                                y una experiencia justa para todos los equipos.”
+                            </p>
+                        </div>
+                    </div>
+                </aside>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- SERVICIOS -->
+<section id="servicios" class="section section-services">
+    <header class="services-header">
+        <span class="about-pill">Servicios de arbitraje</span>
+        <h2 class="section-title">Servicios</h2>
+        <p class="section-subtitle">
+            Brindamos arbitraje profesional para tus campeonatos de fútbol, vóley y básquet,
+            adaptándonos al nivel de competencia y al tipo de torneo que organices.
+        </p>
+    </header>
+
+    <!-- Cards de servicios por deporte -->
+    <div class="services-grid">
+        <article class="service-card" th:each="sport, stat : ${sports}">
+            <div class="service-card-inner">
+                <div class="service-header">
+                    <div class="service-icon" th:switch="${sport.nombre}">
+                        <span th:case="'Fútbol'">⚽</span>
+                        <span th:case="'Vóley'">🏐</span>
+                        <span th:case="'Básquet'">🏀</span>
+                        <span th:case="*">🎯</span>
+                    </div>
+                    <div>
+                        <h3 class="service-title" th:text="${sport.nombre}">Fútbol</h3>
+                        <p class="service-tagline"
+                           th:text="'Arbitraje especializado en ' + ${sport.nombre}">
+                            Arbitraje especializado en fútbol
+                        </p>
+                    </div>
+                </div>
+
+                <p class="service-description" th:text="${sport.descripcion}">
+                    Descripción del servicio para este deporte.
+                </p>
+
+                <ul class="service-list">
+                    <li>Eventos: ligas, campeonatos relámpago, amistosos y torneos internos.</li>
+                    <li>Asignación de 1 a 3 árbitros por partido según categoría y reglamento.</li>
+                    <li>Control de tiempos, faltas, tarjetas y actas según lo requiera la organización.</li>
+                </ul>
+
+                <div class="service-footer">
+                    <span class="service-badge">Cobertura por fecha o por torneo completo</span>
+                    <a th:href="@{/solicitud}" class="btn btn-ghost service-btn">
+                        Solicitar para <span th:text="${sport.nombre}">Fútbol</span>
+                    </a>
+                </div>
+            </div>
+        </article>
+    </div>
+
+    <!-- Proceso de contratación -->
+    <section class="services-steps">
+        <h3 class="services-steps-title">¿Cómo funciona el servicio?</h3>
+        <div class="services-steps-grid">
+            <div class="services-step">
+                <span class="services-step-number">1</span>
+                <h4>Envías la solicitud</h4>
+                <p>Completa el formulario con fechas, horarios, deporte y tipo de torneo.</p>
+            </div>
+            <div class="services-step">
+                <span class="services-step-number">2</span>
+                <h4>Confirmamos disponibilidad</h4>
+                <p>Te respondemos coordinando cantidad de partidos, categorías y condiciones.</p>
+            </div>
+            <div class="services-step">
+                <span class="services-step-number">3</span>
+                <h4>Asignamos árbitros</h4>
+                <p>Designamos al equipo de árbitros y coordinamos su presencia en cada fecha.</p>
+            </div>
+        </div>
+    </section>
+</section>
+
+<!-- NUESTRO EQUIPO (CARRUSEL DE IMÁGENES) -->
+<section id="arbitros" class="section section-referees">
+    <header class="referees-header">
+        <span class="about-pill">Nuestro staff</span>
+        <h2 class="section-title">Nuestro equipo de árbitros</h2>
+        <p class="section-subtitle">
+            Un equipo de árbitros preparados para dirigir campeonatos de fútbol, vóley y básquet,
+            con foco en el orden, la imparcialidad y el respeto por el juego.
+        </p>
+    </header>
+
+    <div class="referee-carousel">
+        <button class="referee-nav referee-nav-prev" type="button">&#10094;</button>
+
+        <div class="referee-track">
+            <!-- Usa tus fotos reales aquí -->
+            <div class="referee-slide active">
+                <img src="/img/arbitro1.jpg" alt="Árbitro en cancha 1">
+            </div>
+            <div class="referee-slide">
+                <img src="/img/arbitro2.jpg" alt="Árbitro en cancha 2">
+            </div>
+            <div class="referee-slide">
+                <img src="/img/arbitro3.jpg" alt="Árbitro en partido 3">
+            </div>
+            <div class="referee-slide">
+                <img src="/img/arbitro4.jpg" alt="Árbitro en torneo 4">
+            </div>
+            <div class="referee-slide">
+                <img src="/img/arbitro5.jpg" alt="Árbitro en torneo 5">
+            </div>
+        </div>
+
+        <button class="referee-nav referee-nav-next" type="button">&#10095;</button>
+    </div>
+
+    <div class="referee-dots">
+        <button type="button" class="ref-dot active" data-index="0"></button>
+        <button type="button" class="ref-dot" data-index="1"></button>
+        <button type="button" class="ref-dot" data-index="2"></button>
+        <button type="button" class="ref-dot" data-index="3"></button>
+        <button type="button" class="ref-dot" data-index="4"></button>
+    </div>
+
+    <p class="referees-caption">
+        Estas imágenes son referenciales y representan el estilo y compromiso de nuestro equipo
+        de arbitraje en diferentes torneos y categorías.
+    </p>
+</section>
+
+ <!-- CLIENTES Y TESTIMONIOS -->
+<section id="clientes" class="section section-clients">
+    <header class="clients-header">
+        <span class="about-pill">Clientes y aliados</span>
+        <h2 class="section-title">Clientes y aliados</h2>
+        <p class="section-subtitle">
+            Ligas, colegios y empresas que han confiado en nuestro servicio de arbitraje
+            para la organización de sus campeonatos y eventos deportivos.
+        </p>
+    </header>
+
+      <!-- 🔹 Logos estáticos de clientes (siempre visibles) -->
+    <div class="clients-logos">
+        <div class="client-logo-item">
+            <img src="/img/clientes/logo1.png" alt="Cliente 1">
+        </div>
+        <div class="client-logo-item">
+            <img src="/img/clientes/logo2.png" alt="Cliente 2">
+        </div>
+        <div class="client-logo-item">
+            <img src="/img/clientes/logo3.png" alt="Cliente 3">
+        </div>
+        <div class="client-logo-item">
+            <img src="/img/clientes/logo4.png" alt="Cliente 4">
+        </div>
+        <div class="client-logo-item">
+            <img src="/img/clientes/logo5.png" alt="Cliente 5">
+        </div>
+        <div class="client-logo-item">
+            <img src="/img/clientes/logo6.png" alt="Cliente 6">
+        </div>
+        <div class="client-logo-item">
+            <img src="/img/clientes/logo7.png" alt="Cliente 7">
+        </div>
+        <div class="client-logo-item">
+            <img src="/img/clientes/logo8.png" alt="Cliente 8">
+        </div>
+        <div class="client-logo-item">
+            <img src="/img/clientes/logo9.png" alt="Cliente 9">
+        </div>
+    </div>
+
+    <!-- Estado vacío -->
+    <div th:if="${#lists.isEmpty(clients)}">
+        <p class="card-text">Aún no hay clientes registrados, pero pronto los verás aquí.</p>
+    </div>
+
+    <!-- Grid de clientes -->
+    <div th:if="${!#lists.isEmpty(clients)}" class="clients-grid">
+    <article class="client-card" th:each="cli, stat : ${clients}">
+            <div class="client-header">
+                <div class="client-logo-wrapper">
+                    <img th:src="@{/img/clientes/logo-{idx}.png(idx=${stat.index + 1})}"
+                        alt="Logo cliente"
+                        class="client-logo">
+                </div>
+                <div>
+                    <h3 class="client-name" th:text="${cli.nombre}">Nombre cliente</h3>
+                    <p class="client-type" th:text="${cli.tipo}">Liga</p>
+                </div>
+            </div>
+            <p class="client-description" th:text="${cli.descripcion}">
+                Descripción del cliente o tipo de torneo.
+            </p>
+
+            <p class="client-link" th:if="${cli.sitioWeb != null}">
+                <a th:href="${cli.sitioWeb}" target="_blank">
+                    Ver sitio web
+                </a>
+            </p>
+        </article>
+    </div>
+
+        <!-- TESTIMONIOS -->
+    <section class="section-testimonials">
+        <h3 class="section-title testimonials-title">Testimonios</h3>
+        <p class="section-subtitle">
+            Opiniones de algunas organizaciones que han trabajado con nuestro equipo de arbitraje.
+        </p>
+
+        <div class="testimonials-grid">
+            <article class="card testimonial-card">
+                <div class="testimonial-quote-icon">“</div>
+                <p class="testimonial-quote">
+                    “Trabajar con Árbitros Rubén Lozano nos dio tranquilidad en todo el campeonato.
+                    Puntuales, claros en las decisiones y muy organizados.”
+                </p>
+                <p class="testimonial-meta">
+                    <span class="testimonial-name">Juan Pérez</span>
+                    <span class="testimonial-role">Coordinador deportivo</span>
+                    <span class="testimonial-separator">·</span>
+                    <span class="testimonial-client">Liga Empresarial Sur</span>
+                    <span class="testimonial-separator">·</span>
+                    <span class="testimonial-sport">Fútbol</span>
+                    <span class="testimonial-separator">·</span>
+                    <span class="testimonial-date">2024</span>
+                </p>
+            </article>
+
+            <article class="card testimonial-card">
+                <div class="testimonial-quote-icon">“</div>
+                <p class="testimonial-quote">
+                    “Manejaron muy bien los partidos de vóley escolar, respetando los tiempos y
+                    explicando las decisiones a los chicos cuando fue necesario.”
+                </p>
+                <p class="testimonial-meta">
+                    <span class="testimonial-name">Carolina Díaz</span>
+                    <span class="testimonial-role">Directora</span>
+                    <span class="testimonial-separator">·</span>
+                    <span class="testimonial-client">Colegio Santa María</span>
+                    <span class="testimonial-separator">·</span>
+                    <span class="testimonial-sport">Vóley</span>
+                    <span class="testimonial-separator">·</span>
+                    <span class="testimonial-date">2023</span>
+                </p>
+            </article>
+
+            <article class="card testimonial-card">
+                <div class="testimonial-quote-icon">“</div>
+                <p class="testimonial-quote">
+                    “Para nuestro torneo relámpago de básquet necesitábamos árbitros serios y rápidos.
+                    Cumplieron con todo lo acordado y los equipos quedaron conformes.”
+                </p>
+                <p class="testimonial-meta">
+                    <span class="testimonial-name">Luis Romero</span>
+                    <span class="testimonial-role">Organizador</span>
+                    <span class="testimonial-separator">·</span>
+                    <span class="testimonial-client">Copa Centro</span>
+                    <span class="testimonial-separator">·</span>
+                    <span class="testimonial-sport">Básquet</span>
+                    <span class="testimonial-separator">·</span>
+                    <span class="testimonial-date">2024</span>
+                </p>
+            </article>
+        </div>
+    </section>
+
+</section>
+
+
+    
+</main>
+
+<a href="https://wa.me/51922495615?text=Hola%20quiero%20informaci%C3%B3n%20sobre%20servicios%20de%20arbitraje"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener">
+    <img src="/img/whatsapp.svg" alt="WhatsApp">
+</a>
+
+
+<footer class="footer">
+    &copy; 2025 Árbitros Rubén Lozano · Todos los derechos reservados
+</footer>
+
+<script>
+    (function() {
+        const slides = Array.from(document.querySelectorAll('.referee-slide'));
+        const dots = Array.from(document.querySelectorAll('.ref-dot'));
+        if (!slides.length) return;
+
+        let current = 0;
+
+        function updateSlides() {
+            const lastIndex = slides.length - 1;
+            const prevIndex = (current - 1 + slides.length) % slides.length;
+            const nextIndex = (current + 1) % slides.length;
+
+            slides.forEach((slide, index) => {
+                slide.classList.remove('center', 'left', 'right', 'hidden');
+                if (index === current) {
+                    slide.classList.add('center');
+                } else if (index === prevIndex) {
+                    slide.classList.add('left');
+                } else if (index === nextIndex) {
+                    slide.classList.add('right');
+                } else {
+                    slide.classList.add('hidden');
+                }
+            });
+
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === current);
+            });
+        }
+
+        function goNext() {
+            current = (current + 1) % slides.length;
+            updateSlides();
+        }
+
+        function goPrev() {
+            current = (current - 1 + slides.length) % slides.length;
+            updateSlides();
+        }
+
+        document.querySelector('.referee-nav-next')?.addEventListener('click', goNext);
+        document.querySelector('.referee-nav-prev')?.addEventListener('click', goPrev);
+
+        dots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                const idx = parseInt(dot.getAttribute('data-index'), 10);
+                if (!isNaN(idx)) {
+                    current = idx;
+                    updateSlides();
+                }
+            });
+        });
+
+        // Estado inicial
+        updateSlides();
+    })();
+</script>
+
+
+
+</body>
+</html>
+
